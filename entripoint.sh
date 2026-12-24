@@ -24,7 +24,9 @@ if [ -n "${D}" ]; then
 fi
 
 if [ -n "${KEY}" ]; then
-    params="${params} -o \"IdentitiesOnly=yes\" -i ${KEY}"
+    params="${params} -o IdentitiesOnly=yes -i ${KEY}"
 fi
+
+echo "autossh ${params} ${HOST}"
 
 autossh ${params} ${HOST}
