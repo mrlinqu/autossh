@@ -13,5 +13,7 @@ ENV HOST=""
 ENV PORT="22"
 ENV L=""
 ENV D=""
+ENV KEY=""
+
 
 ENTRYPOINT ["/entripoint.sh"]

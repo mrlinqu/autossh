@@ -23,8 +23,8 @@ if [ -n "${D}" ]; then
     params="${params} -D ${D}"
 fi
 
-params="${params} ${HOST}"
+if [ -n "${KEY}" ]; then
+    params="${params} -o \"IdentitiesOnly=yes\" -i ${KEY}"
+fi
 
-echo autossh ${params}
-
-autossh ${params}
+autossh ${params} ${HOST}
